@@ -1,0 +1,5 @@
+# ENGLISH-QUEST files ignored
+.claude/
+node_modules/
+temp_extract/
+*.zip

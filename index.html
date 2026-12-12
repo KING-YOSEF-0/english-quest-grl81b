@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1c">
+  <title>English Quest — Begin Your Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/lessons.css">
+  <link rel="stylesheet" href="css/themes.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="English Quest home">
+      <span class="brand-mark">✦</span><span>ENGLISH <b>QUEST</b></span>
+    </a>
+    <div class="topbar-right"><span class="status-dot"></span><span>YOUR LEARNING ADVENTURE</span></div>
+  </header>
+
+  <main class="shell">
+    <section id="welcomeScreen" class="welcome-screen">
+      <div class="eyebrow"><span></span> A NEW KIND OF ENGLISH LEARNING</div>
+      <h1>Every word is a step.<br><em>Every level is a victory.</em></h1>
+      <p class="hero-copy">Enter the world of English Quest. Learn at your own pace, complete challenges, and unlock your path to Grammar Mastery.</p>
+
+      <div class="welcome-panel">
+        <div class="panel-symbol">✧</div>
+        <div class="panel-content">
+          <span class="small-label">YOUR ADVENTURE STARTS HERE</span>
+          <h2>What should we call you?</h2>
+          <p>Your name will appear on your learning profile and progress screen.</p>
+          <form id="registrationForm">
+            <label class="sr-only" for="studentName">Your name</label>
+            <input id="studentName" name="studentName" type="text" maxlength="24" autocomplete="given-name" placeholder="Enter your name..." required>
+            <button class="primary-button" type="submit">Begin my journey <span>→</span></button>
+            <p id="formError" class="form-error" role="alert"></p>
+          </form>
+          <div class="privacy-note">✦ Progress is saved in this browser on this device.</div>
+        </div>
+      </div>
+      <div class="feature-row">
+        <div><span>01</span><b>Learn</b><small>Clear lessons</small></div>
+        <div><span>02</span><b>Challenge</b><small>Test your skills</small></div>
+        <div><span>03</span><b>Unlock</b><small>Reach new worlds</small></div>
+      </div>
+    </section>
+
+    <section id="dashboardScreen" class="dashboard-screen hidden" aria-live="polite">
+      <div class="dashboard-heading">
+        <div>
+          <div class="eyebrow"><span></span> YOUR ADVENTURE IS READY</div>
+          <h1>Welcome, <em id="studentGreeting">Learner</em></h1>
+          <p class="hero-copy">Your journey begins with the foundations. One lesson at a time.</p>
+        </div>
+        <button id="changeNameButton" class="text-button" type="button">Change name</button>
+      </div>
+
+      <div class="profile-strip">
+        <div class="avatar">✦</div>
+        <div class="profile-copy"><span class="small-label">YOUR STUDENT PROFILE</span><strong id="profileName">Learner</strong><small>New Adventurer · Class 9</small></div>
+        <div class="profile-stat"><strong id="xpValue">0</strong><small>XP EARNED</small></div>
+        <div class="profile-stat"><strong id="progressValue">0%</strong><small>JOURNEY</small></div>
+      </div>
+
+      <div class="section-heading"><div><span class="small-label">THE FOUR LEARNING WORLDS</span><h2>Choose your destination</h2></div><span class="locked-note">Worlds unlock as you progress</span></div>
+      <div class="world-grid">
+        <article class="world-card world-open">
+          <div class="world-art art-library"><span>✧</span></div>
+          <div class="world-info"><span class="world-number">WORLD 01 · AVAILABLE FIRST</span><h3>The Foundation Academy</h3><p>Build your English from the ground up.</p><button id="enterWorldButton" class="world-button" type="button">Explore world <span>→</span></button></div>
+        </article>
+        <article class="world-card world-open"><div class="world-art art-clock"><span>◷</span></div><div class="world-info"><span class="world-number">WORLD 02 · PART 6 AVAILABLE</span><h3>The Grammar Kingdom</h3><p>Master the rules that shape language.</p><button id="enterWorld2Button" class="world-button" type="button">Explore world <span>→</span></button></div></article>
+        <article class="world-card world-locked"><div class="world-art art-forest"><span>✺</span><div class="lock">⌑</div></div><div class="world-info"><span class="world-number">WORLD 03 · LOCKED</span><h3>The Language Laboratory</h3><p>Explore meaning, vocabulary, and reference.</p><span class="locked-label">Complete World 02 to unlock</span></div></article>
+        <article class="world-card world-locked"><div class="world-art art-writing"><span>✒</span><div class="lock">⌑</div></div><div class="world-info"><span class="world-number">WORLD 04 · LOCKED</span><h3>The Writing Realm</h3><p>Turn your knowledge into confident writing.</p><span class="locked-label">Complete World 03 to unlock</span></div></article>
+      </div>
+      <div class="coming-note"><span>✦</span> Learn each available lesson, pass its examination, and build your grammar mastery step by step.</div>
+    </section>
+
+    <section id="quizScreen" class="quiz-screen hidden" aria-live="polite">
+      <button id="quizExit" class="back-link" type="button">← Exit examination</button>
+      <div class="quiz-hero"><span id="quizModeLabel" class="small-label">TOPIC PRACTICE</span><h1 id="quizTitle">Topic Examination</h1><p>Read every option carefully. Choose the best answer.</p></div>
+      <div class="quiz-progress-meta"><span id="quizCounter">QUESTION 1 / 32</span><span id="quizAnswered">0 answered</span></div><div class="quiz-progress"><span id="quizProgressFill"></span></div>
+      <article id="quizQuestionPanel" class="quiz-question-panel"><div class="quiz-question-top"><span id="quizDifficulty" class="quiz-difficulty">EASY LEVEL</span><span>ONE BEST ANSWER</span></div><h2 id="quizQuestion"></h2><div id="quizOptions" class="quiz-options"></div><p id="quizFeedback" class="quiz-feedback" role="status"></p><div class="quiz-navigation"><button id="quizPrevious" class="secondary-button" type="button">← Previous</button><button id="quizNext" class="primary-button" type="button">Next question →</button></div></article>
+      <article id="quizResult" class="quiz-result hidden"><span class="small-label">EXAMINATION REPORT</span><h2 id="quizResultTitle">Topic cleared!</h2><div id="quizPercent" class="quiz-percent">0%</div><div class="quiz-result-meta"><span id="quizPassStatus">PASSED</span><span id="quizEarnedXP">+0 XP</span></div><p id="quizResultMessage"></p><div class="quiz-result-actions"><button id="quizRetry" class="secondary-button" type="button">Retake examination</button><button id="quizReviewToggle" class="secondary-button" type="button">Review answers</button><button id="quizReturn" class="primary-button" type="button">Return to lesson</button></div><div id="quizReview" class="quiz-review hidden"></div></article>
+    </section>
+  </main>
+  <footer><span>ENGLISH QUEST</span><span>LEARN · PRACTISE · LEVEL UP</span></footer>
+  <script src="data/world1.js"></script>
+  <script src="data/world2.js"></script>
+  <script src="data/grammar-expansion.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="data/quizzes.js"></script>
+  <script src="js/quizzes.js"></script>
+</body>
+</html>

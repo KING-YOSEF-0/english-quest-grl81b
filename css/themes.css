@@ -1,0 +1,5 @@
+/* Topic-specific palettes will be introduced as each content world is authored. */
+body[data-theme="library"]{--topic-accent:#e7bd72}
+body[data-theme="clock"]{--topic-accent:#91a9e9}
+body[data-theme="forest"]{--topic-accent:#83c6a5}
+body[data-theme="writing"]{--topic-accent:#d9a08b}
